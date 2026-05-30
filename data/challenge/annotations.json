@@ -1,0 +1,4392 @@
+{
+  "schema": "reacqtrack.synthetic.v1",
+  "seed": 19,
+  "frame_size": [
+    320,
+    240
+  ],
+  "fps": 10,
+  "description": "Small synthetic object-tracking benchmark with classical-tracker failure modes.",
+  "sequences": [
+    {
+      "name": "occlusion_reentry",
+      "video": "videos/occlusion_reentry.mp4",
+      "annotation_csv": "annotations/occlusion_reentry.csv",
+      "frames": 90,
+      "init_bbox": [
+        15.0,
+        105.0,
+        54.0,
+        46.0
+      ],
+      "challenge_tags": [
+        "camera_shake",
+        "full_occlusion",
+        "illumination_change",
+        "similar_distractor"
+      ],
+      "annotations": [
+        {
+          "frame": 0,
+          "bbox": [
+            15.0,
+            105.0,
+            54.0,
+            46.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 1,
+          "bbox": [
+            15.0,
+            108.0,
+            54.0,
+            45.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 2,
+          "bbox": [
+            16.0,
+            111.0,
+            53.0,
+            44.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 3,
+          "bbox": [
+            19.0,
+            114.0,
+            54.0,
+            43.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 4,
+          "bbox": [
+            23.0,
+            118.0,
+            54.0,
+            42.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 5,
+          "bbox": [
+            26.0,
+            122.0,
+            53.0,
+            42.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 6,
+          "bbox": [
+            29.0,
+            126.0,
+            52.0,
+            40.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 7,
+          "bbox": [
+            30.0,
+            130.0,
+            53.0,
+            40.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 8,
+          "bbox": [
+            33.0,
+            133.0,
+            53.0,
+            40.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 9,
+          "bbox": [
+            37.0,
+            136.0,
+            53.0,
+            40.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 10,
+          "bbox": [
+            41.0,
+            138.0,
+            53.0,
+            40.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 11,
+          "bbox": [
+            47.0,
+            139.0,
+            53.0,
+            40.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 12,
+          "bbox": [
+            51.0,
+            140.0,
+            54.0,
+            40.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 13,
+          "bbox": [
+            55.0,
+            140.0,
+            54.0,
+            40.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 14,
+          "bbox": [
+            57.0,
+            139.0,
+            53.0,
+            41.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 15,
+          "bbox": [
+            58.0,
+            140.0,
+            55.0,
+            41.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 16,
+          "bbox": [
+            60.0,
+            139.0,
+            55.0,
+            42.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 17,
+          "bbox": [
+            63.0,
+            139.0,
+            55.0,
+            43.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 18,
+          "bbox": [
+            66.0,
+            139.0,
+            56.0,
+            44.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 19,
+          "bbox": [
+            69.0,
+            139.0,
+            56.0,
+            44.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 20,
+          "bbox": [
+            69.0,
+            138.0,
+            57.0,
+            44.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 21,
+          "bbox": [
+            68.0,
+            137.0,
+            56.0,
+            43.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 22,
+          "bbox": [
+            68.0,
+            135.0,
+            57.0,
+            43.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 23,
+          "bbox": [
+            70.0,
+            133.0,
+            57.0,
+            44.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 24,
+          "bbox": [
+            74.0,
+            132.0,
+            57.0,
+            43.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 25,
+          "bbox": [
+            77.0,
+            131.0,
+            57.0,
+            42.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 26,
+          "bbox": [
+            81.0,
+            130.0,
+            57.0,
+            42.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 27,
+          "bbox": [
+            83.0,
+            130.0,
+            56.0,
+            41.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 28,
+          "bbox": [
+            85.0,
+            131.0,
+            56.0,
+            40.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 29,
+          "bbox": [
+            88.0,
+            131.0,
+            55.0,
+            39.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 30,
+          "bbox": [
+            93.0,
+            131.0,
+            54.0,
+            38.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 31,
+          "bbox": [
+            99.0,
+            131.0,
+            54.0,
+            37.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 32,
+          "bbox": [
+            105.0,
+            131.0,
+            54.0,
+            35.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 33,
+          "bbox": [
+            109.0,
+            129.0,
+            53.0,
+            34.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 34,
+          "bbox": [
+            112.0,
+            127.0,
+            52.0,
+            33.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 35,
+          "bbox": [
+            113.0,
+            124.0,
+            53.0,
+            32.0
+          ],
+          "visible": 0.208,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 36,
+          "bbox": [
+            114.0,
+            120.0,
+            53.0,
+            34.0
+          ],
+          "visible": 0.211,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 37,
+          "bbox": [
+            116.0,
+            116.0,
+            54.0,
+            35.0
+          ],
+          "visible": 0.193,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 38,
+          "bbox": [
+            120.0,
+            113.0,
+            54.0,
+            35.0
+          ],
+          "visible": 0.141,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 39,
+          "bbox": [
+            123.0,
+            111.0,
+            54.0,
+            35.0
+          ],
+          "visible": 0.107,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 40,
+          "bbox": [
+            125.0,
+            108.0,
+            54.0,
+            36.0
+          ],
+          "visible": 0.093,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 41,
+          "bbox": [
+            124.0,
+            106.0,
+            55.0,
+            35.0
+          ],
+          "visible": 0.131,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 42,
+          "bbox": [
+            124.0,
+            103.0,
+            55.0,
+            35.0
+          ],
+          "visible": 0.153,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 43,
+          "bbox": [
+            125.0,
+            99.0,
+            54.0,
+            36.0
+          ],
+          "visible": 0.159,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 44,
+          "bbox": [
+            128.0,
+            97.0,
+            54.0,
+            34.0
+          ],
+          "visible": 0.126,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 45,
+          "bbox": [
+            131.0,
+            94.0,
+            54.0,
+            34.0
+          ],
+          "visible": 0.093,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 46,
+          "bbox": [
+            135.0,
+            91.0,
+            54.0,
+            34.0
+          ],
+          "visible": 0.041,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 47,
+          "bbox": [
+            139.0,
+            90.0,
+            53.0,
+            33.0
+          ],
+          "visible": 0.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 48,
+          "bbox": [
+            141.0,
+            88.0,
+            53.0,
+            32.0
+          ],
+          "visible": 0.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 49,
+          "bbox": [
+            144.0,
+            88.0,
+            52.0,
+            31.0
+          ],
+          "visible": 0.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 50,
+          "bbox": [
+            147.0,
+            88.0,
+            52.0,
+            31.0
+          ],
+          "visible": 0.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 51,
+          "bbox": [
+            151.0,
+            88.0,
+            52.0,
+            31.0
+          ],
+          "visible": 0.035,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 52,
+          "bbox": [
+            157.0,
+            89.0,
+            52.0,
+            31.0
+          ],
+          "visible": 0.127,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 53,
+          "bbox": [
+            163.0,
+            90.0,
+            52.0,
+            31.0
+          ],
+          "visible": 0.219,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 54,
+          "bbox": [
+            166.0,
+            91.0,
+            53.0,
+            31.0
+          ],
+          "visible": 0.268,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 55,
+          "bbox": [
+            168.0,
+            92.0,
+            52.0,
+            30.0
+          ],
+          "visible": 0.269,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 56,
+          "bbox": [
+            169.0,
+            92.0,
+            52.0,
+            30.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 57,
+          "bbox": [
+            170.0,
+            91.0,
+            53.0,
+            31.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 58,
+          "bbox": [
+            173.0,
+            91.0,
+            52.0,
+            31.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 59,
+          "bbox": [
+            177.0,
+            90.0,
+            52.0,
+            32.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 60,
+          "bbox": [
+            179.0,
+            90.0,
+            53.0,
+            34.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 61,
+          "bbox": [
+            179.0,
+            89.0,
+            54.0,
+            35.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 62,
+          "bbox": [
+            180.0,
+            90.0,
+            54.0,
+            36.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 63,
+          "bbox": [
+            179.0,
+            91.0,
+            55.0,
+            37.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 64,
+          "bbox": [
+            179.0,
+            92.0,
+            56.0,
+            38.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 65,
+          "bbox": [
+            183.0,
+            92.0,
+            56.0,
+            40.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 66,
+          "bbox": [
+            186.0,
+            93.0,
+            57.0,
+            41.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 67,
+          "bbox": [
+            191.0,
+            93.0,
+            57.0,
+            42.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 68,
+          "bbox": [
+            194.0,
+            93.0,
+            56.0,
+            43.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 69,
+          "bbox": [
+            196.0,
+            95.0,
+            57.0,
+            42.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 70,
+          "bbox": [
+            198.0,
+            96.0,
+            56.0,
+            42.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 71,
+          "bbox": [
+            202.0,
+            98.0,
+            56.0,
+            43.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 72,
+          "bbox": [
+            207.0,
+            101.0,
+            57.0,
+            43.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 73,
+          "bbox": [
+            213.0,
+            105.0,
+            56.0,
+            43.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 74,
+          "bbox": [
+            218.0,
+            108.0,
+            56.0,
+            43.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 75,
+          "bbox": [
+            221.0,
+            113.0,
+            55.0,
+            42.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 76,
+          "bbox": [
+            222.0,
+            117.0,
+            55.0,
+            43.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 77,
+          "bbox": [
+            223.0,
+            121.0,
+            55.0,
+            42.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 78,
+          "bbox": [
+            225.0,
+            124.0,
+            55.0,
+            41.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 79,
+          "bbox": [
+            228.0,
+            127.0,
+            55.0,
+            41.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 80,
+          "bbox": [
+            232.0,
+            129.0,
+            54.0,
+            40.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 81,
+          "bbox": [
+            234.0,
+            131.0,
+            53.0,
+            40.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 82,
+          "bbox": [
+            235.0,
+            132.0,
+            53.0,
+            39.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 83,
+          "bbox": [
+            234.0,
+            134.0,
+            53.0,
+            39.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 84,
+          "bbox": [
+            235.0,
+            136.0,
+            53.0,
+            39.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 85,
+          "bbox": [
+            237.0,
+            137.0,
+            53.0,
+            38.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 86,
+          "bbox": [
+            240.0,
+            138.0,
+            53.0,
+            39.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 87,
+          "bbox": [
+            246.0,
+            139.0,
+            52.0,
+            39.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 88,
+          "bbox": [
+            249.0,
+            140.0,
+            53.0,
+            39.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        },
+        {
+          "frame": 89,
+          "bbox": [
+            252.0,
+            140.0,
+            52.0,
+            39.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "full_occlusion",
+            "similar_distractor",
+            "illumination_change",
+            "camera_shake"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "fast_scale_blur",
+      "video": "videos/fast_scale_blur.mp4",
+      "annotation_csv": "annotations/fast_scale_blur.csv",
+      "frames": 90,
+      "init_bbox": [
+        30.0,
+        42.0,
+        33.0,
+        22.0
+      ],
+      "challenge_tags": [
+        "fast_motion",
+        "motion_blur",
+        "partial_occlusion",
+        "scale_change"
+      ],
+      "annotations": [
+        {
+          "frame": 0,
+          "bbox": [
+            30.0,
+            42.0,
+            33.0,
+            22.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 1,
+          "bbox": [
+            29.0,
+            46.0,
+            35.0,
+            24.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 2,
+          "bbox": [
+            31.0,
+            50.0,
+            36.0,
+            25.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 3,
+          "bbox": [
+            34.0,
+            54.0,
+            37.0,
+            28.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 4,
+          "bbox": [
+            39.0,
+            58.0,
+            38.0,
+            30.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 5,
+          "bbox": [
+            43.0,
+            62.0,
+            39.0,
+            31.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 6,
+          "bbox": [
+            46.0,
+            67.0,
+            40.0,
+            32.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 7,
+          "bbox": [
+            48.0,
+            69.0,
+            41.0,
+            35.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 8,
+          "bbox": [
+            50.0,
+            72.0,
+            42.0,
+            35.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 9,
+          "bbox": [
+            53.0,
+            73.0,
+            42.0,
+            36.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 10,
+          "bbox": [
+            57.0,
+            72.0,
+            43.0,
+            36.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 11,
+          "bbox": [
+            62.0,
+            71.0,
+            44.0,
+            36.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 12,
+          "bbox": [
+            65.0,
+            69.0,
+            43.0,
+            37.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 13,
+          "bbox": [
+            66.0,
+            66.0,
+            44.0,
+            37.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 14,
+          "bbox": [
+            66.0,
+            64.0,
+            45.0,
+            36.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 15,
+          "bbox": [
+            66.0,
+            61.0,
+            44.0,
+            36.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 16,
+          "bbox": [
+            68.0,
+            60.0,
+            43.0,
+            35.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 17,
+          "bbox": [
+            70.0,
+            58.0,
+            44.0,
+            35.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 18,
+          "bbox": [
+            73.0,
+            57.0,
+            43.0,
+            33.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 19,
+          "bbox": [
+            76.0,
+            56.0,
+            42.0,
+            31.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 20,
+          "bbox": [
+            77.0,
+            55.0,
+            42.0,
+            30.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 21,
+          "bbox": [
+            78.0,
+            55.0,
+            40.0,
+            28.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 22,
+          "bbox": [
+            79.0,
+            54.0,
+            42.0,
+            29.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 23,
+          "bbox": [
+            81.0,
+            52.0,
+            43.0,
+            31.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 24,
+          "bbox": [
+            85.0,
+            51.0,
+            45.0,
+            34.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 25,
+          "bbox": [
+            89.0,
+            52.0,
+            47.0,
+            37.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 26,
+          "bbox": [
+            93.0,
+            53.0,
+            48.0,
+            38.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 27,
+          "bbox": [
+            96.0,
+            57.0,
+            49.0,
+            40.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 28,
+          "bbox": [
+            97.0,
+            61.0,
+            50.0,
+            40.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 29,
+          "bbox": [
+            99.0,
+            65.0,
+            51.0,
+            43.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 30,
+          "bbox": [
+            103.0,
+            70.0,
+            50.0,
+            43.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 31,
+          "bbox": [
+            107.0,
+            75.0,
+            52.0,
+            44.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 32,
+          "bbox": [
+            111.0,
+            80.0,
+            52.0,
+            44.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 33,
+          "bbox": [
+            114.0,
+            83.0,
+            52.0,
+            45.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 34,
+          "bbox": [
+            114.0,
+            87.0,
+            53.0,
+            45.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 35,
+          "bbox": [
+            114.0,
+            91.0,
+            52.0,
+            44.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 36,
+          "bbox": [
+            114.0,
+            94.0,
+            52.0,
+            43.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 37,
+          "bbox": [
+            116.0,
+            97.0,
+            52.0,
+            43.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 38,
+          "bbox": [
+            118.0,
+            101.0,
+            53.0,
+            41.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 39,
+          "bbox": [
+            122.0,
+            105.0,
+            52.0,
+            39.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 40,
+          "bbox": [
+            124.0,
+            108.0,
+            51.0,
+            38.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 41,
+          "bbox": [
+            125.0,
+            112.0,
+            50.0,
+            34.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 42,
+          "bbox": [
+            127.0,
+            114.0,
+            49.0,
+            33.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 43,
+          "bbox": [
+            129.0,
+            114.0,
+            49.0,
+            34.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 44,
+          "bbox": [
+            131.0,
+            113.0,
+            51.0,
+            36.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 45,
+          "bbox": [
+            136.0,
+            110.0,
+            53.0,
+            39.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 46,
+          "bbox": [
+            140.0,
+            107.0,
+            55.0,
+            42.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 47,
+          "bbox": [
+            143.0,
+            104.0,
+            56.0,
+            45.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 48,
+          "bbox": [
+            145.0,
+            102.0,
+            58.0,
+            46.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 49,
+          "bbox": [
+            147.0,
+            100.0,
+            58.0,
+            48.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 50,
+          "bbox": [
+            150.0,
+            99.0,
+            58.0,
+            50.0
+          ],
+          "visible": 0.44,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 51,
+          "bbox": [
+            153.0,
+            97.0,
+            59.0,
+            51.0
+          ],
+          "visible": 0.451,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 52,
+          "bbox": [
+            157.0,
+            98.0,
+            60.0,
+            51.0
+          ],
+          "visible": 0.451,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 53,
+          "bbox": [
+            160.0,
+            97.0,
+            61.0,
+            52.0
+          ],
+          "visible": 0.462,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 54,
+          "bbox": [
+            161.0,
+            96.0,
+            62.0,
+            53.0
+          ],
+          "visible": 0.472,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 55,
+          "bbox": [
+            162.0,
+            96.0,
+            61.0,
+            52.0
+          ],
+          "visible": 0.462,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 56,
+          "bbox": [
+            161.0,
+            95.0,
+            62.0,
+            52.0
+          ],
+          "visible": 0.462,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 57,
+          "bbox": [
+            162.0,
+            96.0,
+            61.0,
+            50.0
+          ],
+          "visible": 0.44,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 58,
+          "bbox": [
+            164.0,
+            97.0,
+            61.0,
+            49.0
+          ],
+          "visible": 0.429,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 59,
+          "bbox": [
+            167.0,
+            98.0,
+            61.0,
+            48.0
+          ],
+          "visible": 0.417,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 60,
+          "bbox": [
+            170.0,
+            99.0,
+            60.0,
+            47.0
+          ],
+          "visible": 0.404,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 61,
+          "bbox": [
+            173.0,
+            104.0,
+            58.0,
+            44.0
+          ],
+          "visible": 0.364,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 62,
+          "bbox": [
+            174.0,
+            108.0,
+            59.0,
+            41.0
+          ],
+          "visible": 0.317,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 63,
+          "bbox": [
+            176.0,
+            113.0,
+            56.0,
+            39.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 64,
+          "bbox": [
+            179.0,
+            118.0,
+            55.0,
+            38.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 65,
+          "bbox": [
+            182.0,
+            121.0,
+            59.0,
+            42.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 66,
+          "bbox": [
+            186.0,
+            124.0,
+            61.0,
+            45.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 67,
+          "bbox": [
+            190.0,
+            127.0,
+            64.0,
+            49.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 68,
+          "bbox": [
+            193.0,
+            130.0,
+            65.0,
+            51.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 69,
+          "bbox": [
+            195.0,
+            133.0,
+            66.0,
+            53.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 70,
+          "bbox": [
+            196.0,
+            136.0,
+            67.0,
+            55.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 71,
+          "bbox": [
+            198.0,
+            139.0,
+            68.0,
+            57.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 72,
+          "bbox": [
+            203.0,
+            142.0,
+            68.0,
+            58.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 73,
+          "bbox": [
+            206.0,
+            145.0,
+            69.0,
+            59.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 74,
+          "bbox": [
+            209.0,
+            149.0,
+            70.0,
+            59.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 75,
+          "bbox": [
+            210.0,
+            152.0,
+            69.0,
+            60.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 76,
+          "bbox": [
+            210.0,
+            153.0,
+            70.0,
+            61.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 77,
+          "bbox": [
+            209.0,
+            155.0,
+            71.0,
+            59.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 78,
+          "bbox": [
+            210.0,
+            155.0,
+            70.0,
+            58.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 79,
+          "bbox": [
+            213.0,
+            153.0,
+            70.0,
+            57.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 80,
+          "bbox": [
+            216.0,
+            151.0,
+            70.0,
+            56.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 81,
+          "bbox": [
+            219.0,
+            150.0,
+            69.0,
+            53.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 82,
+          "bbox": [
+            221.0,
+            148.0,
+            68.0,
+            51.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 83,
+          "bbox": [
+            223.0,
+            147.0,
+            66.0,
+            47.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 84,
+          "bbox": [
+            225.0,
+            145.0,
+            65.0,
+            45.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 85,
+          "bbox": [
+            229.0,
+            144.0,
+            64.0,
+            43.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 86,
+          "bbox": [
+            233.0,
+            141.0,
+            66.0,
+            47.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 87,
+          "bbox": [
+            237.0,
+            138.0,
+            69.0,
+            50.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 88,
+          "bbox": [
+            241.0,
+            135.0,
+            71.0,
+            54.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        },
+        {
+          "frame": 89,
+          "bbox": [
+            243.0,
+            133.0,
+            72.0,
+            57.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "fast_motion",
+            "scale_change",
+            "motion_blur",
+            "partial_occlusion"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "camouflage_distractors",
+      "video": "videos/camouflage_distractors.mp4",
+      "annotation_csv": "annotations/camouflage_distractors.csv",
+      "frames": 90,
+      "init_bbox": [
+        163.0,
+        105.0,
+        46.0,
+        30.0
+      ],
+      "challenge_tags": [
+        "camouflage",
+        "many_distractors",
+        "specular_glare",
+        "stop_and_go"
+      ],
+      "annotations": [
+        {
+          "frame": 0,
+          "bbox": [
+            163.0,
+            105.0,
+            46.0,
+            30.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 1,
+          "bbox": [
+            168.0,
+            109.0,
+            47.0,
+            31.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 2,
+          "bbox": [
+            173.0,
+            113.0,
+            49.0,
+            34.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 3,
+          "bbox": [
+            180.0,
+            117.0,
+            49.0,
+            35.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 4,
+          "bbox": [
+            188.0,
+            121.0,
+            50.0,
+            37.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 5,
+          "bbox": [
+            194.0,
+            126.0,
+            51.0,
+            38.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 6,
+          "bbox": [
+            200.0,
+            130.0,
+            51.0,
+            40.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 7,
+          "bbox": [
+            202.0,
+            134.0,
+            52.0,
+            41.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 8,
+          "bbox": [
+            205.0,
+            137.0,
+            53.0,
+            42.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 9,
+          "bbox": [
+            208.0,
+            140.0,
+            54.0,
+            43.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 10,
+          "bbox": [
+            213.0,
+            140.0,
+            54.0,
+            45.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 11,
+          "bbox": [
+            217.0,
+            142.0,
+            54.0,
+            45.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 12,
+          "bbox": [
+            220.0,
+            142.0,
+            54.0,
+            46.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 13,
+          "bbox": [
+            222.0,
+            143.0,
+            54.0,
+            47.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 14,
+          "bbox": [
+            222.0,
+            142.0,
+            54.0,
+            48.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 15,
+          "bbox": [
+            221.0,
+            144.0,
+            55.0,
+            48.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 16,
+          "bbox": [
+            223.0,
+            145.0,
+            54.0,
+            48.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 17,
+          "bbox": [
+            226.0,
+            145.0,
+            54.0,
+            49.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 18,
+          "bbox": [
+            230.0,
+            146.0,
+            54.0,
+            49.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 19,
+          "bbox": [
+            232.0,
+            147.0,
+            55.0,
+            50.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 20,
+          "bbox": [
+            234.0,
+            148.0,
+            54.0,
+            49.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 21,
+          "bbox": [
+            234.0,
+            147.0,
+            54.0,
+            50.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 22,
+          "bbox": [
+            234.0,
+            147.0,
+            55.0,
+            49.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 23,
+          "bbox": [
+            237.0,
+            146.0,
+            54.0,
+            49.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 24,
+          "bbox": [
+            240.0,
+            144.0,
+            54.0,
+            49.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 25,
+          "bbox": [
+            241.0,
+            142.0,
+            55.0,
+            49.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 26,
+          "bbox": [
+            243.0,
+            140.0,
+            54.0,
+            49.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 27,
+          "bbox": [
+            241.0,
+            139.0,
+            54.0,
+            48.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 28,
+          "bbox": [
+            239.0,
+            137.0,
+            54.0,
+            47.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 29,
+          "bbox": [
+            235.0,
+            135.0,
+            54.0,
+            47.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 30,
+          "bbox": [
+            233.0,
+            131.0,
+            54.0,
+            47.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 31,
+          "bbox": [
+            231.0,
+            128.0,
+            54.0,
+            45.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 32,
+          "bbox": [
+            230.0,
+            124.0,
+            54.0,
+            45.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 33,
+          "bbox": [
+            226.0,
+            119.0,
+            54.0,
+            44.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 34,
+          "bbox": [
+            220.0,
+            114.0,
+            53.0,
+            42.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 35,
+          "bbox": [
+            214.0,
+            108.0,
+            53.0,
+            41.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 36,
+          "bbox": [
+            209.0,
+            103.0,
+            52.0,
+            40.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 37,
+          "bbox": [
+            206.0,
+            98.0,
+            51.0,
+            39.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 38,
+          "bbox": [
+            204.0,
+            93.0,
+            50.0,
+            38.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 39,
+          "bbox": [
+            201.0,
+            89.0,
+            50.0,
+            36.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 40,
+          "bbox": [
+            198.0,
+            87.0,
+            49.0,
+            34.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 41,
+          "bbox": [
+            194.0,
+            83.0,
+            48.0,
+            33.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 42,
+          "bbox": [
+            190.0,
+            81.0,
+            46.0,
+            31.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 43,
+          "bbox": [
+            185.0,
+            77.0,
+            47.0,
+            32.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 44,
+          "bbox": [
+            181.0,
+            73.0,
+            48.0,
+            33.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 45,
+          "bbox": [
+            179.0,
+            68.0,
+            48.0,
+            35.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 46,
+          "bbox": [
+            175.0,
+            64.0,
+            50.0,
+            36.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 47,
+          "bbox": [
+            170.0,
+            61.0,
+            51.0,
+            38.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 48,
+          "bbox": [
+            163.0,
+            57.0,
+            51.0,
+            40.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 49,
+          "bbox": [
+            155.0,
+            55.0,
+            52.0,
+            41.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 50,
+          "bbox": [
+            149.0,
+            53.0,
+            52.0,
+            42.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 51,
+          "bbox": [
+            142.0,
+            52.0,
+            53.0,
+            43.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 52,
+          "bbox": [
+            137.0,
+            50.0,
+            53.0,
+            45.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 53,
+          "bbox": [
+            131.0,
+            50.0,
+            54.0,
+            45.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 54,
+          "bbox": [
+            125.0,
+            49.0,
+            54.0,
+            45.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 55,
+          "bbox": [
+            116.0,
+            47.0,
+            54.0,
+            46.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 56,
+          "bbox": [
+            108.0,
+            45.0,
+            54.0,
+            48.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 57,
+          "bbox": [
+            102.0,
+            43.0,
+            54.0,
+            48.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 58,
+          "bbox": [
+            97.0,
+            42.0,
+            54.0,
+            48.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 59,
+          "bbox": [
+            94.0,
+            42.0,
+            54.0,
+            49.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 60,
+          "bbox": [
+            91.0,
+            42.0,
+            54.0,
+            49.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 61,
+          "bbox": [
+            87.0,
+            43.0,
+            55.0,
+            49.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 62,
+          "bbox": [
+            83.0,
+            45.0,
+            54.0,
+            49.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 63,
+          "bbox": [
+            78.0,
+            48.0,
+            54.0,
+            50.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 64,
+          "bbox": [
+            75.0,
+            51.0,
+            54.0,
+            50.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 65,
+          "bbox": [
+            73.0,
+            55.0,
+            54.0,
+            50.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 66,
+          "bbox": [
+            72.0,
+            60.0,
+            55.0,
+            49.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 67,
+          "bbox": [
+            71.0,
+            64.0,
+            54.0,
+            49.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 68,
+          "bbox": [
+            68.0,
+            68.0,
+            54.0,
+            48.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 69,
+          "bbox": [
+            63.0,
+            72.0,
+            55.0,
+            48.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 70,
+          "bbox": [
+            59.0,
+            76.0,
+            54.0,
+            48.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 71,
+          "bbox": [
+            56.0,
+            82.0,
+            54.0,
+            47.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 72,
+          "bbox": [
+            54.0,
+            88.0,
+            54.0,
+            47.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 73,
+          "bbox": [
+            52.0,
+            94.0,
+            54.0,
+            46.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 74,
+          "bbox": [
+            51.0,
+            100.0,
+            54.0,
+            45.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 75,
+          "bbox": [
+            48.0,
+            106.0,
+            54.0,
+            44.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 76,
+          "bbox": [
+            46.0,
+            112.0,
+            53.0,
+            43.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 77,
+          "bbox": [
+            43.0,
+            117.0,
+            52.0,
+            42.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 78,
+          "bbox": [
+            43.0,
+            121.0,
+            52.0,
+            41.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 79,
+          "bbox": [
+            45.0,
+            125.0,
+            51.0,
+            39.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 80,
+          "bbox": [
+            48.0,
+            128.0,
+            50.0,
+            38.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 81,
+          "bbox": [
+            51.0,
+            131.0,
+            50.0,
+            37.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 82,
+          "bbox": [
+            53.0,
+            134.0,
+            49.0,
+            35.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 83,
+          "bbox": [
+            55.0,
+            137.0,
+            48.0,
+            33.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 84,
+          "bbox": [
+            57.0,
+            141.0,
+            47.0,
+            32.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 85,
+          "bbox": [
+            61.0,
+            145.0,
+            46.0,
+            30.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 86,
+          "bbox": [
+            66.0,
+            146.0,
+            47.0,
+            33.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 87,
+          "bbox": [
+            70.0,
+            148.0,
+            48.0,
+            34.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 88,
+          "bbox": [
+            74.0,
+            150.0,
+            49.0,
+            36.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        },
+        {
+          "frame": 89,
+          "bbox": [
+            76.0,
+            151.0,
+            51.0,
+            37.0
+          ],
+          "visible": 1.0,
+          "tags": [
+            "camouflage",
+            "many_distractors",
+            "specular_glare",
+            "stop_and_go"
+          ]
+        }
+      ]
+    }
+  ]
+}

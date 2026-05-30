@@ -147,15 +147,6 @@ Verified run on the included benchmark dataset:
 | Visible success rate, IoU >= 0.50 | 0.797 |
 | Mean center error | 6.75 px |
 
-### Comparison With Previous Tracker
-
-| Metric | Previous | Current | Delta |
-|---|---:|---:|---:|
-| Mean IoU | 0.566 | 0.606 | +0.040 |
-| Success rate, IoU >= 0.50 | 0.696 | 0.719 | +0.023 |
-| Visible success rate, IoU >= 0.50 | 0.770 | 0.797 | +0.027 |
-| Mean center error | 7.11 px | 6.75 px | -0.36 px |
-
 ### Per-Sequence Visible Success
 
 | Sequence | Challenge | Visible Success |
